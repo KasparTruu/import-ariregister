@@ -1,0 +1,9 @@
+node_modules/
+.cache/
+
+# Local data artifacts (too large for GitHub)
+registry.db
+yldandmed.json.zip
+*.db
+*.zip
+*.csv
