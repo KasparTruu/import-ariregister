@@ -7,7 +7,7 @@ Simple CLI tool for downloading Estonian Business Registry data into SQLite, the
 Run these commands in your project folder:
 
 ```bash
-cd /home/omagad/ariregister
+cd ariregister
 npm install
 
 # Import core company data
@@ -78,6 +78,7 @@ npm start -- search --county "Tallinn"
 npm start -- search --county "Tartu"
 npm start -- search --county "Pärnu"
 npm start -- search --county "Narva"
+npm start -- search --county "Kuressaare"
 ```
 
 To see available place values in your own database:
